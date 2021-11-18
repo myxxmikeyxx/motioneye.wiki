@@ -14,7 +14,7 @@
 
 2. Install `motion`:
 
-        wget https://github.com/Motion-Project/motion/releases/download/release-4.3.2/pi_buster_motion_4.3.2-1_armhf.deb 
+        wget https://github.com/Motion-Project/motion/releases/download/release-4.4.0/pi_buster_motion_4.4.0-1_armhf.deb`
         dpkg -i pi_buster_motion_4.3.2-1_armhf.deb 
 
     Disable motion service, motionEye controls motion
